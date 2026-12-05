@@ -6,6 +6,13 @@ Taskaid is task management between you and your agents. Work, context and next s
 
 **Connection.** The plugin talks only to taskaid.ai: the MCP server at `https://taskaid.ai/mcp`, and Taskaid's OAuth sign-in under `https://taskaid.ai/.well-known/` and `https://taskaid.ai/oauth/`. You sign in with your Taskaid account in the browser; there's no API key, and the plugin stores no credentials. Each action runs as your own account, limited to what you approved.
 
+## Claude
+
+1. Open [Taskaid in Claude's directory](https://claude.ai/directory/connectors/taskaid) and connect it.
+2. Sign in to Taskaid in the browser and approve the access you want to grant. On Team and Enterprise plans, an Owner adds Taskaid for the organization first, and each member then connects their own account.
+
+Claude Code picks the connection up from the same account as **claude.ai Taskaid**. The `claude` folder is Taskaid's plugin for Claude's directory and uses the same server; [its README](claude/README.md) covers Cowork and Claude Code. [Taskaid for Claude](https://taskaid.ai/integrations/claude) and [Taskaid for Claude Code](https://taskaid.ai/integrations/claude-code) have prompts to try and troubleshooting.
+
 ## Cursor
 
 1. Add Taskaid from the [Cursor Marketplace](https://cursor.com/marketplace).
@@ -50,7 +57,7 @@ The server is named **taskaid_taskaid**, as it is when `agy plugin import gemini
 
 ## Disconnect
 
-Log out of the server in Cursor's **Customize**, run `grok plugin uninstall taskaid`, `gemini extensions uninstall taskaid` or `agy plugin uninstall taskaid`, run `hermes mcp remove taskaid` and `hermes plugins uninstall taskaid`, or remove `taskaid` from Kiro's MCP configuration. You can also disconnect an app under **Connected apps** in Taskaid's [Settings](https://taskaid.ai/settings); for Antigravity and Kiro, do that too, since both keep their sign-in after Taskaid is removed.
+Remove Taskaid in Claude, log out of the server in Cursor's **Customize**, run `grok plugin uninstall taskaid`, `gemini extensions uninstall taskaid` or `agy plugin uninstall taskaid`, run `hermes mcp remove taskaid` and `hermes plugins uninstall taskaid`, or remove `taskaid` from Kiro's MCP configuration. You can also disconnect an app under **Connected apps** in Taskaid's [Settings](https://taskaid.ai/settings); for Antigravity and Kiro, do that too, since both keep their sign-in after Taskaid is removed.
 
 The [MCP server reference](https://taskaid.ai/docs/mcp) describes the tools. Taskaid's [Privacy Policy](https://taskaid.ai/privacy) and [Terms of Service](https://taskaid.ai/terms) apply.
 

@@ -8,14 +8,16 @@ Taskaid is task management between you and your agents. Work, context and next s
 
 ## Set up
 
+Needs Hermes Agent 1.0 or later; `hermes update` brings an older one up to date.
+
 1. Install the plugin: `hermes plugins install taskaid --enable`.
 2. Sign in. Hermes signs in to a server only from your own configuration, so this adds the same server there:
 
    ```sh
-   hermes mcp add taskaid --url https://taskaid.ai/mcp --auth oauth --connect-timeout 300
+   hermes mcp add taskaid --url https://taskaid.ai/mcp --auth oauth
    ```
 
-   Approve the access you want to grant in the browser. Over SSH, paste the address your browser lands on back into the terminal.
+   Approve the access you want to grant in the browser; Hermes waits up to five minutes, then lists Taskaid's tools and asks to enable them. Over SSH, paste the address your browser lands on back into the terminal.
 3. Optionally, add Taskaid's skills, which tell Hermes when and how to use Taskaid:
 
    ```sh

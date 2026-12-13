@@ -60,7 +60,7 @@ Antigravity names the server `taskaid_taskaid`, the same name an imported Gemini
    hermes plugins enable taskaid
    ```
 
-3. Sign in with `hermes mcp add taskaid --url https://taskaid.ai/mcp --auth oauth --connect-timeout 300`, approve on Taskaid, and check that the tools are listed.
+3. Sign in with `hermes mcp add taskaid --url https://taskaid.ai/mcp --auth oauth`, approve on Taskaid, and check that the tools are listed.
 4. In a session, open a task by its reference, then create a task, add to its note and complete it. Check the changes in Taskaid.
 5. Remove the local copy with `hermes mcp remove taskaid` and `hermes plugins uninstall taskaid`.
 

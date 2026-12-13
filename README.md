@@ -42,7 +42,7 @@ The server is named **taskaid_taskaid**, as it is when `agy plugin import gemini
 ## Hermes Agent
 
 1. Install the plugin: `hermes plugins install taskaid --enable`.
-2. Sign in with `hermes mcp add taskaid --url https://taskaid.ai/mcp --auth oauth --connect-timeout 300` and approve the access you want to grant.
+2. Sign in with `hermes mcp add taskaid --url https://taskaid.ai/mcp --auth oauth` and approve the access you want to grant. This needs Hermes Agent 1.0 or later.
 
 [The plugin's README](hermes/README.md) adds Taskaid's skills, and [Taskaid for Hermes Agent](https://taskaid.ai/integrations/hermes) has prompts to try and troubleshooting.
 

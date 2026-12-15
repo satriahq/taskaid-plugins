@@ -55,9 +55,16 @@ The server is named **taskaid_taskaid**, as it is when `agy plugin import gemini
 
 [Taskaid for Kiro](https://taskaid.ai/integrations/kiro) has prompts to try and troubleshooting.
 
+## VS Code
+
+1. Run **MCP: Add Server…** from the Command Palette, choose **HTTP**, enter `https://taskaid.ai/mcp` and use `taskaid` as the server ID.
+2. In Agent mode, ask Copilot something like "What's on my Taskaid plan for today?" When it asks to connect to **taskaid**, choose **Authenticate** and approve the access you want to grant in the browser.
+
+Allow Taskaid's skills and tools when Copilot asks for them.
+
 ## Disconnect
 
-Remove Taskaid in Claude, log out of the server in Cursor's **Customize**, run `grok plugin uninstall taskaid`, `gemini extensions uninstall taskaid` or `agy plugin uninstall taskaid`, run `hermes mcp remove taskaid` and `hermes plugins uninstall taskaid`, or remove `taskaid` from Kiro's MCP configuration. You can also disconnect an app under **Connected apps** in Taskaid's [Settings](https://taskaid.ai/settings); for Antigravity and Kiro, do that too, since both keep their sign-in after Taskaid is removed.
+Remove Taskaid in Claude, log out of the server in Cursor's **Customize**, run `grok plugin uninstall taskaid`, `gemini extensions uninstall taskaid` or `agy plugin uninstall taskaid`, run `hermes mcp remove taskaid` and `hermes plugins uninstall taskaid`, remove `taskaid` from Kiro's MCP configuration, or remove it from VS Code's MCP servers. You can also disconnect an app under **Connected apps** in Taskaid's [Settings](https://taskaid.ai/settings); for Antigravity and Kiro, do that too, since both keep their sign-in after Taskaid is removed.
 
 The [MCP server reference](https://taskaid.ai/docs/mcp) describes the tools. Taskaid's [Privacy Policy](https://taskaid.ai/privacy) and [Terms of Service](https://taskaid.ai/terms) apply.
 

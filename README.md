@@ -62,6 +62,8 @@ The server is named **taskaid_taskaid**, as it is when `agy plugin import gemini
 
 Allow Taskaid's skills and tools when Copilot asks for them.
 
+[Taskaid for Visual Studio Code](https://taskaid.ai/integrations/vscode) has prompts to try and troubleshooting.
+
 ## Disconnect
 
 Remove Taskaid in Claude, log out of the server in Cursor's **Customize**, run `grok plugin uninstall taskaid`, `gemini extensions uninstall taskaid` or `agy plugin uninstall taskaid`, run `hermes mcp remove taskaid` and `hermes plugins uninstall taskaid`, remove `taskaid` from Kiro's MCP configuration, or remove it from VS Code's MCP servers. You can also disconnect an app under **Connected apps** in Taskaid's [Settings](https://taskaid.ai/settings); for Antigravity and Kiro, do that too, since both keep their sign-in after Taskaid is removed.

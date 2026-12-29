@@ -4,7 +4,7 @@ Connects [Hermes Agent](https://hermes-agent.nousresearch.com) to [Taskaid](http
 
 Taskaid is task management between you and your agents. Work, context and next steps stay connected across conversations and assistants. Hermes can capture something as a task with a day on it, pick a task up by its reference and carry on from its note, and plan your day.
 
-**Connection.** The plugin talks only to taskaid.ai: the MCP server at `https://taskaid.ai/mcp`, and Taskaid's OAuth sign-in under `https://taskaid.ai/.well-known/` and `https://taskaid.ai/oauth/`. You sign in with your Taskaid account in the browser; there's no API key. Hermes keeps the sign-in, and the plugin holds no credentials. Each action runs as your own account, limited to what you approved. Taskaid is free to use, with an optional Pro plan; see [Pricing](https://taskaid.ai/pricing).
+**Connection.** The plugin talks only to taskaid.ai: the MCP server at `https://taskaid.ai/mcp`, and Taskaid's OAuth sign-in under `https://taskaid.ai/.well-known/` and `https://taskaid.ai/oauth/`. You sign in with your Taskaid account in the browser; there's no API key. Hermes keeps the sign-in, and the plugin holds no credentials. Each action runs as your own account, limited to what you approved. Taskaid has free and paid plans; see [Pricing](https://taskaid.ai/pricing).
 
 ## Set up
 
